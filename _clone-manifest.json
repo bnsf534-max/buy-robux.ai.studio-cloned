@@ -1,0 +1,241 @@
+{
+  "clonedAt": "2026-12-16T12:20:15.899Z",
+  "rootUrl": "https://buy-robux.ai.studio/",
+  "host": "buy-robux.ai.studio",
+  "title": "Roblox",
+  "rewrittenLinks": true,
+  "totalFiles": 21,
+  "files": [
+    {
+      "id": "fd35583",
+      "localPath": "sitemap.xml",
+      "originalUrl": "https://buy-robux.ai.studio/sitemap.xml",
+      "category": "html",
+      "mimeType": "text/html",
+      "size": 2438,
+      "status": 200,
+      "discoveredFrom": "Site Metadata",
+      "isText": true
+    },
+    {
+      "id": "6cc8115",
+      "localPath": "robots.txt",
+      "originalUrl": "https://buy-robux.ai.studio/robots.txt",
+      "category": "html",
+      "mimeType": "text/html",
+      "size": 2438,
+      "status": 200,
+      "discoveredFrom": "Site Metadata",
+      "isText": true
+    },
+    {
+      "id": "da960ea",
+      "localPath": "index.html",
+      "originalUrl": "https://buy-robux.ai.studio/",
+      "category": "html",
+      "mimeType": "text/html",
+      "size": 2438,
+      "status": 200,
+      "discoveredFrom": "Root URL",
+      "isText": true
+    },
+    {
+      "id": "e9e05e7",
+      "localPath": "favicon.ico",
+      "originalUrl": "https://buy-robux.ai.studio/favicon.ico",
+      "category": "image",
+      "mimeType": "image/vnd.microsoft.icon",
+      "size": 25785,
+      "status": 200,
+      "discoveredFrom": "Site Metadata",
+      "isText": false
+    },
+    {
+      "id": "7dc4702",
+      "localPath": "pwa-192x192.png",
+      "originalUrl": "https://buy-robux.ai.studio/pwa-192x192.png",
+      "category": "image",
+      "mimeType": "image/png",
+      "size": 6380,
+      "status": 200,
+      "discoveredFrom": "https://buy-robux.ai.studio/sitemap.xml",
+      "isText": false
+    },
+    {
+      "id": "330ffe4",
+      "localPath": "apple-touch-icon.png",
+      "originalUrl": "https://buy-robux.ai.studio/apple-touch-icon.png",
+      "category": "image",
+      "mimeType": "image/png",
+      "size": 4949,
+      "status": 200,
+      "discoveredFrom": "https://buy-robux.ai.studio/sitemap.xml",
+      "isText": false
+    },
+    {
+      "id": "9766e39",
+      "localPath": "manifest.json",
+      "originalUrl": "https://buy-robux.ai.studio/manifest.json",
+      "category": "data",
+      "mimeType": "application/json",
+      "size": 610,
+      "status": 200,
+      "discoveredFrom": "https://buy-robux.ai.studio/sitemap.xml",
+      "isText": true
+    },
+    {
+      "id": "4ca4392",
+      "localPath": "fonts/buildersans-regular.woff2",
+      "originalUrl": "https://buy-robux.ai.studio/fonts/buildersans-regular.woff2",
+      "category": "font",
+      "mimeType": "font/woff2",
+      "size": 34952,
+      "status": 200,
+      "discoveredFrom": "https://buy-robux.ai.studio/sitemap.xml",
+      "isText": false
+    },
+    {
+      "id": "da8e28e",
+      "localPath": "fonts/buildersans-semibold.woff2",
+      "originalUrl": "https://buy-robux.ai.studio/fonts/buildersans-semibold.woff2",
+      "category": "font",
+      "mimeType": "font/woff2",
+      "size": 35780,
+      "status": 200,
+      "discoveredFrom": "https://buy-robux.ai.studio/sitemap.xml",
+      "isText": false
+    },
+    {
+      "id": "4cfb0fe",
+      "localPath": "assets/vendor-icons-NBB6TSam.js",
+      "originalUrl": "https://buy-robux.ai.studio/assets/vendor-icons-NBB6TSam.js",
+      "category": "js",
+      "mimeType": "text/javascript",
+      "size": 16923,
+      "status": 200,
+      "discoveredFrom": "https://buy-robux.ai.studio/sitemap.xml",
+      "isText": true
+    },
+    {
+      "id": "1c2358f",
+      "localPath": "assets/rolldown-runtime-D9-fqq9M.js",
+      "originalUrl": "https://buy-robux.ai.studio/assets/rolldown-runtime-D9-fqq9M.js",
+      "category": "js",
+      "mimeType": "text/javascript",
+      "size": 86,
+      "status": 200,
+      "discoveredFrom": "https://buy-robux.ai.studio/sitemap.xml",
+      "isText": true
+    },
+    {
+      "id": "a6dadd0",
+      "localPath": "fonts/buildersans-bold.woff2",
+      "originalUrl": "https://buy-robux.ai.studio/fonts/buildersans-bold.woff2",
+      "category": "font",
+      "mimeType": "font/woff2",
+      "size": 35360,
+      "status": 200,
+      "discoveredFrom": "https://buy-robux.ai.studio/sitemap.xml",
+      "isText": false
+    },
+    {
+      "id": "dcc6a27",
+      "localPath": "assets/index-DB3P5icV.css",
+      "originalUrl": "https://buy-robux.ai.studio/assets/index-DB3P5icV.css",
+      "category": "css",
+      "mimeType": "text/css",
+      "size": 88777,
+      "status": 200,
+      "discoveredFrom": "https://buy-robux.ai.studio/sitemap.xml",
+      "isText": true
+    },
+    {
+      "id": "86a1dd2",
+      "localPath": "assets/vendor-react-BZuClj9k.js",
+      "originalUrl": "https://buy-robux.ai.studio/assets/vendor-react-BZuClj9k.js",
+      "category": "js",
+      "mimeType": "text/javascript",
+      "size": 210968,
+      "status": 200,
+      "discoveredFrom": "https://buy-robux.ai.studio/sitemap.xml",
+      "isText": true
+    },
+    {
+      "id": "8918810",
+      "localPath": "assets/index-YElpCW1Q.js",
+      "originalUrl": "https://buy-robux.ai.studio/assets/index-YElpCW1Q.js",
+      "category": "js",
+      "mimeType": "text/javascript",
+      "size": 65928,
+      "status": 200,
+      "discoveredFrom": "https://buy-robux.ai.studio/sitemap.xml",
+      "isText": true
+    },
+    {
+      "id": "5849a74",
+      "localPath": "_websocket-interceptor_258c761.js",
+      "originalUrl": "https://buy-robux.ai.studio/_websocket-interceptor.js?v=1",
+      "category": "js",
+      "mimeType": "application/javascript",
+      "size": 2808,
+      "status": 200,
+      "discoveredFrom": "https://buy-robux.ai.studio/sitemap.xml",
+      "isText": true
+    },
+    {
+      "id": "5c3f916",
+      "localPath": "pwa-512x512.png",
+      "originalUrl": "https://buy-robux.ai.studio/pwa-512x512.png",
+      "category": "image",
+      "mimeType": "image/png",
+      "size": 19920,
+      "status": 200,
+      "discoveredFrom": "manifest.json",
+      "isText": false
+    },
+    {
+      "id": "b61638c",
+      "localPath": "pwa-maskable-512x512.png",
+      "originalUrl": "https://buy-robux.ai.studio/pwa-maskable-512x512.png",
+      "category": "image",
+      "mimeType": "image/png",
+      "size": 12706,
+      "status": 200,
+      "discoveredFrom": "manifest.json",
+      "isText": false
+    },
+    {
+      "id": "4e98595",
+      "localPath": "fonts/buildersans-light.woff2",
+      "originalUrl": "https://buy-robux.ai.studio/fonts/buildersans-light.woff2",
+      "category": "font",
+      "mimeType": "font/woff2",
+      "size": 35252,
+      "status": 200,
+      "discoveredFrom": "assets/index-DB3P5icV.css",
+      "isText": false
+    },
+    {
+      "id": "3bfd220",
+      "localPath": "fonts/buildersans-medium.woff2",
+      "originalUrl": "https://buy-robux.ai.studio/fonts/buildersans-medium.woff2",
+      "category": "font",
+      "mimeType": "font/woff2",
+      "size": 35340,
+      "status": 200,
+      "discoveredFrom": "assets/index-DB3P5icV.css",
+      "isText": false
+    },
+    {
+      "id": "4c2c97c",
+      "localPath": "fonts/buildersans-extrabold.woff2",
+      "originalUrl": "https://buy-robux.ai.studio/fonts/buildersans-extrabold.woff2",
+      "category": "font",
+      "mimeType": "font/woff2",
+      "size": 35200,
+      "status": 200,
+      "discoveredFrom": "assets/index-DB3P5icV.css",
+      "isText": false
+    }
+  ]
+}
